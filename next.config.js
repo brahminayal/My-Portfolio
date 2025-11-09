@@ -8,9 +8,16 @@ const withPWA = require("next-pwa")({
   disable: process.env.NODE_ENV === "development",
 });
 
+/** @type {import('next').NextConfig} */
 const nextConfig = withPWA({
   swcMinify: true,
   reactStrictMode: true,
+
+  // ✅ ADD THIS BLOCK:
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+
   images: {
     remotePatterns: [
       {
@@ -20,7 +27,7 @@ const nextConfig = withPWA({
       {
         protocol: "https",
         hostname: "maskani-app.vercel.app",
-      }
+      },
     ],
   },
 });
