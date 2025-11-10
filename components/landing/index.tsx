@@ -68,14 +68,7 @@ export default function FirstScreen({
             >
               Get in Touch
             </button>
-            <a
-              href="/Lekipising-Liplan-Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`flex cursor-pointer items-center justify-center rounded-br-xl rounded-tl-xl border-[0.5px] border-gray-200 px-4 py-2 font-medium text-gray-100 shadow transition-all duration-150 ease-in hover:border-green/10 hover:text-green/70`}
-            >
-              Download Resume
-            </a>
+            
           </div>
         </div>
       </div>

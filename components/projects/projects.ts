@@ -10,15 +10,15 @@ export const projects: Project[] = [
     {
     title: "Centralised Digital Platform for Comprehensive student activity record in HEIs(Higher Education Institutions)",
     description:
-      "Augmented reality web platform that recreates the life-like experience of walking inside a real-sized house in any location",
+      "Centralised Digital Platform for Comprehensive Student Activity Record is a unified system that stores and manages all academic and co-curricular activities of students in HEIs.",
     features: [
-      "Responsive Design for Mobile and Desktop",
-      "Accessibility Compliance for ADA Standards",
-      "Minimalistic Layout to Reduce Cognitive Load",
+      "Centralized database for easy record retrieval",
+      "Automated report and certificate generation",
+      "Role-based access for students, faculty, and administrators",
     ],
     image:
-      "https://res.cloudinary.com/dpnbddror/image/upload/v1685812969/bg_main_df77us.jpg",
-    link: "https://maskani-app.vercel.app",
+      "/Gemini.png",
+    link: "",
     technologies: [
       {
         svg: NextIcon,
@@ -28,8 +28,12 @@ export const projects: Project[] = [
         svg: TailwindIcon,
         text: "Tailwind CSS",
       },
+      {
+        svg: StyledcIcon,
+        text: "Styled Components",
+      },
     ],
-    status: "Completed",
+    status: "Inactive",
   },
   {
     title: "Navu360",
@@ -55,6 +59,7 @@ export const projects: Project[] = [
         svg: TailwindIcon,
         text: "Tailwind CSS",
       },
+      
       
     ],
     status: "Completed",
@@ -83,30 +88,6 @@ export const projects: Project[] = [
         text: "Styled Components",
       },
       
-    ],
-    status: "Completed",
-  },
-  {
-    title: "Maskani App",
-    description:
-      "Augmented reality web platform that recreates the life-like experience of walking inside a real-sized house in any location",
-    features: [
-      "Responsive Design for Mobile and Desktop",
-      "Accessibility Compliance for ADA Standards",
-      "Minimalistic Layout to Reduce Cognitive Load",
-    ],
-    image:
-      "https://res.cloudinary.com/dpnbddror/image/upload/v1685812969/bg_main_df77us.jpg",
-    link: "https://maskani-app.vercel.app",
-    technologies: [
-      {
-        svg: NextIcon,
-        text: "Next JS",
-      },
-      {
-        svg: TailwindIcon,
-        text: "Tailwind CSS",
-      },
     ],
     status: "Completed",
   },
