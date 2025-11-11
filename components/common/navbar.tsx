@@ -27,7 +27,15 @@ export default function NavBar({activeSection} : {activeSection: string}) {
         <OneNavItem text="_projects" delay={3} isActive={activeSection === "_projects"} />
         <OneNavItem text="_contact-me" delay={4} isActive={activeSection === "_contact-me"} />
       </nav>
-
+      <a
+        id="download-resume"
+        href="/Resume.docx"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="absolute right-8 flex w-max items-center justify-center rounded-full border-[2px] border-white px-4 py-2 font-medium text-white transition-all duration-150 ease-in hover:border-yellow hover:text-yellow"
+      >
+        View resume
+      </a>
       
     </header>
   );

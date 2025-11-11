@@ -130,4 +130,42 @@ export default function AboutMe({
       </div>
     </motion.section>
   );
+  
+  return(
+     <motion.section
+      id="_education"
+      ref={observeRef}
+      className="relative mt-8 cursor-default bg-dark-100/20 p-6 text-[13px] font-medium leading-[150%] text-gray-100 shadow-lg transition-all duration-300 ease-in hover:bg-dark-100/40 md:relative md:m-auto md:mb-32 md:mt-0 md:w-max md:rounded-[30px] md:p-16 md:text-[16px]"
+    >
+      <div className="absolute -top-12 left-1/2 w-[90px] -translate-x-1/2">
+        <motion.div
+          initial={{ width: 0 }}
+          whileInView={{ width: "100%" }}
+          transition={{ duration: 0.5, ease: "easeIn" }}
+          className="heading-gradient-underline h-[1px]"
+        />
+      </div>
+      
+      <h2 className="mb-8 text-2xl font-bold text-white">Education</h2>
+
+      <div className="space-y-8">
+        <div className="education-item">
+          <h3 className="text-xl font-semibold text-green">Lovely Professional University</h3>
+          <p className="text-gray-300">Masters in Computer Application</p>
+          <p className="text-gray-400">2025 - Present</p>
+          <h3 className="text-xl font-semibold text-green">SSJ University</h3>
+          <p className="text-gray-300">Bachelors in Computer Application</p>
+          <p className="text-gray-400">2022 - 2025</p>
+          <p className="mt-2 text-gray-200"></p>
+        </div>
+
+        <div className="education-item">
+          <h3 className="text-xl font-semibold text-green">Your High School Name</h3>
+          <p className="text-gray-300">12th Standard (PCM)</p>
+          <p className="text-gray-400">2021 - 2023</p>
+          <p className="mt-2 text-gray-200">Percentage: 85%</p>
+        </div>
+      </div>
+    </motion.section>
+  );
 }

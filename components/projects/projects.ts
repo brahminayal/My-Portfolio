@@ -36,33 +36,24 @@ export const projects: Project[] = [
     status: "Inactive",
   },
   {
-    title: "Navu360",
+    title: "Online Hotel Reservation Management System",
     description:
-      "Built for businesses. Create, manage, and scale custom training programs effortlessly. Navu360 empowers companies to simplify their training operations and achieve quantifiable development",
+      "SQL Server Based,built for businesses. Create, manage, and scale custom training programs effortlessly. Empower your team with tailored learning experiences.",
     features: [
-      "Single Sign On with Auth0",
-      "Checkout and Subscription by PayStack",
-      "Custom Domain with Vercel and Cloudflare",
-      "Email Marketing with SendGrid",
-      "Fully featured B2B SaaS platform",
-      "SEO Optimized",
+     " Search and filter hotels by location, date, and price.",
+     " View room details, availability, and customer reviews.",
+     "Online booking and instant reservation confirmation.",
+     "User account for managing bookings and cancellations.",
+     "Admin panel to add/update hotels, rooms, and prices.",
+     
     ],
     image:
       "https://res.cloudinary.com/dpnbddror/image/upload/v1699979124/liplan/Screenshot_from_2023-11-14_19-25-16_znvvkv.png",
-    link: "https://navu360.com",
+    link: "",
     technologies: [
-      {
-        svg: NextIcon,
-        text: "Next JS",
-      },
-      {
-        svg: TailwindIcon,
-        text: "Tailwind CSS",
-      },
-      
-      
+            
     ],
-    status: "Completed",
+    status: "Inactive",
   },
  
   {
